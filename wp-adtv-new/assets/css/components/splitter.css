@@ -49,9 +49,12 @@
   pointer-events: none;
 }
 
-.e-splitter__card--ink h3 { color: #fff; }
-.e-splitter__card--ink .e-splitter__lead { color: rgba(255, 255, 255, 0.78); }
-.e-splitter__card--ink .t-eyebrow { color: var(--color-brand-light); }
+/* Dark variant overrides — selectors deliberately bump specificity so they
+   win against the .e-splitter__head h3 / .e-splitter__head .t-eyebrow rules
+   defined further down (same specificity = source order wins; we need higher). */
+.e-splitter__card.e-splitter__card--ink .e-splitter__head h3 { color: #fff; }
+.e-splitter__card.e-splitter__card--ink .e-splitter__head .t-eyebrow { color: var(--color-brand-light); }
+.e-splitter__card.e-splitter__card--ink .e-splitter__lead { color: rgba(255, 255, 255, 0.78); }
 
 .e-splitter__num {
   position: absolute;

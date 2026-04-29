@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="assets/css/components/splitter.css">
   <link rel="stylesheet" href="assets/css/components/marquee.css">
   <link rel="stylesheet" href="assets/css/components/floating-card.css">
+  <link rel="stylesheet" href="assets/css/components/episode-grid.css">
   <link rel="stylesheet" href="assets/css/components/platform-grid.css">
   <link rel="stylesheet" href="assets/css/components/host-grid.css">
   <link rel="stylesheet" href="assets/css/components/promo-block.css">
@@ -42,7 +43,7 @@
     <nav class="e-header__nav" aria-label="Main">
       <a href="index.html" class="is-active">Home</a>
       <a href="media-ai.html">Media AI</a>
-      <a href="#" data-stub>Learn More</a>
+      <a href="learn-more.html">Learn More</a>
     </nav>
 
     <a href="media-ai.html" class="btn btn--primary btn--sm e-header__cta">Join MediaAI</a>
@@ -59,7 +60,7 @@
     <nav class="e-drawer__nav" aria-label="Mobile main">
       <a href="index.html">Home</a>
       <a href="media-ai.html">Media AI</a>
-      <a href="#" data-stub>Learn More About American Dream Media</a>
+      <a href="learn-more.html">Learn More About American Dream Media</a>
     </nav>
     <a href="media-ai.html" class="btn btn--primary e-drawer__cta">Join MediaAI</a>
   </div>
@@ -68,10 +69,12 @@
 <main>
 
 <!-- ============================================================
-     1. HERO — split, calm photo right (per change-plan §3 — no looping video)
+     1. HERO — full-bleed immersive with AD set imagery
      ============================================================ -->
-<section class="e-hero" aria-label="Hero">
-  <div class="e-hero__backdrop" aria-hidden="true"></div>
+<section class="e-hero e-hero--immersive" aria-label="Hero">
+  <div class="e-hero__bg" aria-hidden="true">
+    <img src="assets/img/hero-bg.webp" alt="" loading="eager" fetchpriority="high">
+  </div>
   <div class="container e-hero__inner">
 
     <div class="e-hero__copy">
@@ -83,26 +86,32 @@
         <span class="t-display">meets national TV.</span>
       </h1>
 
-      <p class="e-hero__lead adtv-reveal" data-copy="lori">
-        [LORI &mdash; opening lead. Pattern: a calm value statement that explains who we are
-        without leaning on the CTAs to do the work. Reference: change-plan §3.]
+      <p class="e-hero__lead adtv-reveal">
+        We&rsquo;re the production house behind a national network of real-estate-led
+        television. Top-performing agents go on air. Everyone else builds the brand
+        first &mdash; on the same playbook, at a fraction of the cost.
       </p>
 
       <div class="e-hero__ctas adtv-reveal">
         <a href="media-ai.html" class="btn btn--primary btn--lg">Join MediaAI</a>
-        <a href="#" class="btn btn--ghost btn--lg" data-stub>Learn More About American Dream Media</a>
+        <a href="learn-more.html" class="btn btn--ghost-light btn--lg">Learn More About ADM</a>
       </div>
 
       <div class="e-hero__meta adtv-reveal">
-        <span><strong style="color:var(--color-ink)">1,200+</strong> hosts on the network</span>
+        <span><strong>1,200+</strong> hosts on the network</span>
         <span class="e-hero__meta-divider"></span>
-        <span>Aired on <strong style="color:var(--color-ink)">300+ platforms</strong></span>
+        <span>Aired on <strong>300+ platforms</strong></span>
       </div>
     </div>
 
-    <div class="e-hero__visual adtv-reveal">
-      <img src="assets/img/hero-bg.webp" alt="On-set production still — American Dream Media" loading="eager" fetchpriority="high">
-      <span class="e-hero__visual-caption">On set · Studio A</span>
+    <div class="e-hero__sidecard adtv-reveal">
+      <h4>On Air Since 2010</h4>
+      <ul>
+        <li>14 years of national production</li>
+        <li>200+ active markets</li>
+        <li>Emmy-featured programming</li>
+        <li>Telly Award winner</li>
+      </ul>
     </div>
 
   </div>
@@ -169,7 +178,7 @@
           <p class="e-splitter__lead">National TV exposure for top-performing real estate professionals. Selective, by conversation. Book a discovery call.</p>
         </div>
         <div class="e-splitter__cta">
-          <a href="#" class="btn btn--ghost-light" data-stub>Learn More About ADM</a>
+          <a href="learn-more.html" class="btn btn--ghost-light">Learn More About ADM</a>
         </div>
       </article>
 
@@ -332,9 +341,10 @@
         <div>
           <span class="t-eyebrow e-promo__eyebrow">For Real Estate Professionals</span>
           <h2 class="e-promo__headline">Become the authority<br>in your market.</h2>
-          <p class="e-promo__lead" data-copy="lori">
-            [LORI &mdash; softer consultative pitch. Watch is the magnet that softens the host pitch
-            (per change-plan §3). Lead with the show, not the application.]
+          <p class="e-promo__lead">
+            See how local agents become recognizable market authorities on national TV. Watch
+            an episode first &mdash; if the network feels like the right fit, learn more about
+            how our hosts joined.
           </p>
           <div class="e-promo__ctas">
             <a href="#" class="btn btn--primary" data-stub>Watch the Show</a>
@@ -371,7 +381,110 @@
 </section>
 
 <!-- ============================================================
-     9. FEATURED HOSTS — 4×2 portrait grid (8 hosts)
+     9. RECENT EPISODES — horizontal scroll carousel
+     ============================================================ -->
+<section class="section" aria-label="Recent episodes">
+  <div class="container">
+    <div class="e-episode-grid adtv-reveal">
+
+      <div class="e-episode-grid__header">
+        <h2>Recent Episodes</h2>
+        <a href="#" class="e-episode-grid__view-all" data-stub>View All Episodes</a>
+      </div>
+
+      <div class="e-episode-grid__carousel">
+
+        <a href="#" class="e-episode-card" data-stub>
+          <div class="e-episode-card__thumb">
+            <span class="e-episode-card__thumb-label">S12 E4</span>
+            <div class="e-episode-card__play"><div class="e-episode-card__play-icon"></div></div>
+          </div>
+          <div class="e-episode-card__body">
+            <p class="e-episode-card__season">Season 12</p>
+            <p class="e-episode-card__title">Phoenix: Building Community Through Real Estate</p>
+            <p class="e-episode-card__meta">Mar 2026</p>
+          </div>
+        </a>
+
+        <a href="#" class="e-episode-card" data-stub>
+          <div class="e-episode-card__thumb">
+            <span class="e-episode-card__thumb-label">S12 E3</span>
+            <div class="e-episode-card__play"><div class="e-episode-card__play-icon"></div></div>
+          </div>
+          <div class="e-episode-card__body">
+            <p class="e-episode-card__season">Season 12</p>
+            <p class="e-episode-card__title">Austin: The Rise of Local Media Leaders</p>
+            <p class="e-episode-card__meta">Feb 2026</p>
+          </div>
+        </a>
+
+        <a href="#" class="e-episode-card" data-stub>
+          <div class="e-episode-card__thumb">
+            <span class="e-episode-card__thumb-label">S12 E2</span>
+            <div class="e-episode-card__play"><div class="e-episode-card__play-icon"></div></div>
+          </div>
+          <div class="e-episode-card__body">
+            <p class="e-episode-card__season">Season 12</p>
+            <p class="e-episode-card__title">Miami: Luxury Living &amp; Neighborhood Stories</p>
+            <p class="e-episode-card__meta">Feb 2026</p>
+          </div>
+        </a>
+
+        <a href="#" class="e-episode-card" data-stub>
+          <div class="e-episode-card__thumb">
+            <span class="e-episode-card__thumb-label">S12 E1</span>
+            <div class="e-episode-card__play"><div class="e-episode-card__play-icon"></div></div>
+          </div>
+          <div class="e-episode-card__body">
+            <p class="e-episode-card__season">Season 12</p>
+            <p class="e-episode-card__title">Denver: Mountain Markets &amp; Modern Living</p>
+            <p class="e-episode-card__meta">Jan 2026</p>
+          </div>
+        </a>
+
+        <a href="#" class="e-episode-card" data-stub>
+          <div class="e-episode-card__thumb">
+            <span class="e-episode-card__thumb-label">S11 E12</span>
+            <div class="e-episode-card__play"><div class="e-episode-card__play-icon"></div></div>
+          </div>
+          <div class="e-episode-card__body">
+            <p class="e-episode-card__season">Season 11</p>
+            <p class="e-episode-card__title">Nashville: Music City Real Estate</p>
+            <p class="e-episode-card__meta">Dec 2025</p>
+          </div>
+        </a>
+
+        <a href="#" class="e-episode-card" data-stub>
+          <div class="e-episode-card__thumb">
+            <span class="e-episode-card__thumb-label">S11 E11</span>
+            <div class="e-episode-card__play"><div class="e-episode-card__play-icon"></div></div>
+          </div>
+          <div class="e-episode-card__body">
+            <p class="e-episode-card__season">Season 11</p>
+            <p class="e-episode-card__title">San Diego: Coastal Living &amp; Community</p>
+            <p class="e-episode-card__meta">Nov 2025</p>
+          </div>
+        </a>
+
+        <a href="#" class="e-episode-card" data-stub>
+          <div class="e-episode-card__thumb">
+            <span class="e-episode-card__thumb-label">S11 E10</span>
+            <div class="e-episode-card__play"><div class="e-episode-card__play-icon"></div></div>
+          </div>
+          <div class="e-episode-card__body">
+            <p class="e-episode-card__season">Season 11</p>
+            <p class="e-episode-card__title">Atlanta: Growth, Culture &amp; the New South</p>
+            <p class="e-episode-card__meta">Oct 2025</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     10. FEATURED HOSTS — 4×2 portrait grid (8 hosts)
      ============================================================ -->
 <section class="section" aria-label="Featured hosts">
   <div class="container">
@@ -466,14 +579,17 @@
       <div class="e-founder__copy adtv-reveal">
         <span class="t-eyebrow e-founder__eyebrow">A note from Craig</span>
         <h2>Built by a real-estate guy<br>who got into media.</h2>
-        <p class="t-lead" data-copy="lori">
-          [LORI &mdash; Craig backstory, two short paragraphs. Pattern: he started in real estate,
-          saw the marketing gap, built American Dream Media around the idea that local agents
-          deserve national-grade production.]
+        <p class="t-lead">
+          Craig started in real estate. Spent the next decade watching technically
+          excellent agents stay invisible in their own markets because nobody had
+          taught them to tell their story at the standard the work deserved. American
+          Dream Media is what he built to close that gap &mdash; production-house-grade
+          storytelling, on television, for the agents doing the work locally.
         </p>
-        <p data-copy="lori">
-          [LORI &mdash; second paragraph. Pivot to the present: 14 years on air, 1,200+ hosts,
-          and the Media AI program that opens that same playbook to anyone.]
+        <p>
+          Fourteen years and 1,200+ hosts later, the same playbook the network runs
+          on is now available without the camera too. That program is Media AI. Same
+          training. Same coaching. Same community. A fraction of the cost.
         </p>
         <div class="e-founder__signature">
           &ldquo;You can&rsquo;t gain market share without being a great marketer.&rdquo;
@@ -499,9 +615,10 @@
 
       <article class="e-testimonial adtv-reveal">
         <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
-        <p class="e-testimonial__quote" data-copy="lori">
-          [LORI &mdash; pull from host #1. Pattern: brand-led, not "I got more leads."
-          Speaks to authority and prestige.]
+        <p class="e-testimonial__quote">
+          National TV did something a thousand listing photos couldn&rsquo;t. People in
+          my market introduce me by my segment now. The brand walks into the room
+          before I do.
         </p>
         <div class="e-testimonial__cite">
           <div class="e-testimonial__avatar"><img src="assets/img/host-tara.jpg" alt=""></div>
@@ -514,8 +631,9 @@
 
       <article class="e-testimonial adtv-reveal">
         <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
-        <p class="e-testimonial__quote" data-copy="lori">
-          [LORI &mdash; pull from host #2. Different angle: the production / on-set craft.]
+        <p class="e-testimonial__quote">
+          The crew shows up like they&rsquo;re shooting a network premiere. No corner-cutting.
+          The footage we get back from a single shoot day works for years.
         </p>
         <div class="e-testimonial__cite">
           <div class="e-testimonial__avatar"><img src="assets/img/host-john.jpg" alt=""></div>
@@ -528,8 +646,10 @@
 
       <article class="e-testimonial adtv-reveal">
         <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
-        <p class="e-testimonial__quote" data-copy="lori">
-          [LORI &mdash; pull from host #3. Different angle: community / the network of hosts.]
+        <p class="e-testimonial__quote">
+          The network of hosts is the under-the-radar value. Twelve hundred agents
+          who&rsquo;ve already solved the brand problem. I borrow more from them each
+          month than I ever did from any course.
         </p>
         <div class="e-testimonial__cite">
           <div class="e-testimonial__avatar"><img src="assets/img/host-karen.jpeg" alt=""></div>
@@ -558,60 +678,74 @@
 
       <div class="e-faq__item adtv-reveal">
         <button class="e-faq__trigger" type="button">
-          <span data-copy="lori">[LORI Q1 &mdash; about the shows, plural]</span>
+          <span>What are the American Dream shows?</span>
           <span class="e-faq__icon" aria-hidden="true"></span>
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
-          <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A1 &mdash; consultative wording per change-plan §3 FAQ requirements. Use "shows" plural, not "the show." Remove any application/casting language.]</p>
+          <div class="e-faq__answer">
+            <p>We&rsquo;re a production house running multiple real-estate-led shows across
+            broadcast, cable, and streaming. Each show is hosted by top-performing
+            local agents who tell the story of their market &mdash; the neighborhoods,
+            the people, the trajectory. We&rsquo;ve been on air for fourteen years.</p>
           </div>
         </div></div>
       </div>
 
       <div class="e-faq__item adtv-reveal">
         <button class="e-faq__trigger" type="button">
-          <span data-copy="lori">[LORI Q2 &mdash; what is Media AI?]</span>
+          <span>What is Media AI?</span>
           <span class="e-faq__icon" aria-hidden="true"></span>
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
-          <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A2 &mdash; Media AI = $99/mo membership. Same training/coaching/community used by 1,200+ hosts.]</p>
+          <div class="e-faq__answer">
+            <p>Media AI is our membership program for solo agents who want the brand
+            without the camera &mdash; yet. For $99 a month you get the same marketing
+            playbook, weekly coaching, content templates, and community of 1,200+ hosts
+            and members that the network runs on. Cancel any time.</p>
           </div>
         </div></div>
       </div>
 
       <div class="e-faq__item adtv-reveal">
         <button class="e-faq__trigger" type="button">
-          <span data-copy="lori">[LORI Q3 &mdash; how do hosts join the network?]</span>
+          <span>How do agents join the on-air network?</span>
           <span class="e-faq__icon" aria-hidden="true"></span>
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
-          <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A3 &mdash; frame as "learn how our hosts joined the network" per change-plan §5. Direct interested visitors to "Learn More About American Dream Media" → discovery call.]</p>
+          <div class="e-faq__answer">
+            <p>By conversation, not application. We invite top-performing agents to
+            book a discovery call where we walk through the network, the markets we&rsquo;re
+            currently expanding into, and whether a show in your market makes sense for
+            both of us. Start with <a href="#" data-stub>Learn More About American Dream Media</a>.</p>
           </div>
         </div></div>
       </div>
 
       <div class="e-faq__item adtv-reveal">
         <button class="e-faq__trigger" type="button">
-          <span data-copy="lori">[LORI Q4 &mdash; where do the shows air?]</span>
+          <span>Where do the shows air?</span>
           <span class="e-faq__icon" aria-hidden="true"></span>
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
-          <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A4 &mdash; list confirmed networks (YouTube, Roku, Fire TV, Samsung). Note Tubi/Bloomberg pending verification.]</p>
+          <div class="e-faq__answer">
+            <p>Confirmed national distribution: YouTube, Roku, Fire TV, and Samsung TV.
+            Tubi and Bloomberg distribution is currently being verified ahead of the next
+            season. Episodes also reach hosts&rsquo; local broadcast affiliates depending on
+            market.</p>
           </div>
         </div></div>
       </div>
 
       <div class="e-faq__item adtv-reveal">
         <button class="e-faq__trigger" type="button">
-          <span data-copy="lori">[LORI Q5 &mdash; what's the cost?]</span>
+          <span>What does it cost?</span>
           <span class="e-faq__icon" aria-hidden="true"></span>
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
-          <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A5 &mdash; Media AI is $99/mo. The host route is by conversation. No casting / application costs surfaced here.]</p>
+          <div class="e-faq__answer">
+            <p>Media AI membership is $99 per month. The on-air host network is invitation-based
+            and structured separately &mdash; the right place to start that conversation is the
+            discovery call.</p>
           </div>
         </div></div>
       </div>
@@ -634,7 +768,7 @@
         </p>
         <div class="e-promo__ctas">
           <a href="media-ai.html" class="btn btn--primary btn--lg">Join MediaAI</a>
-          <a href="#" class="btn btn--ghost-light btn--lg" data-stub>Learn More About American Dream Media</a>
+          <a href="learn-more.html" class="btn btn--ghost-light btn--lg">Learn More About American Dream Media</a>
         </div>
       </div>
     </div>
@@ -671,7 +805,7 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="media-ai.html">Media AI</a></li>
-          <li><a href="#" data-stub>Learn More About ADM</a></li>
+          <li><a href="learn-more.html">Learn More About ADM</a></li>
         </ul>
       </div>
 

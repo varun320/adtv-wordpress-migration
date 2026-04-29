@@ -24,11 +24,13 @@ LOAD_ORDER: list[str] = [
     "components/splitter.css",
     "components/marquee.css",
     "components/floating-card.css",
+    "components/episode-grid.css",
     "components/platform-grid.css",
     "components/host-grid.css",
     "components/promo-block.css",
     "components/testimonial.css",
     "components/faq.css",
+    "components/roi-calc.css",
     "components/reveal.css",
 ]
 
