@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media AI — Marketing training, coaching, and community for $99/month · American Dream Media</title>
+  <meta name="description" content="Get the same marketing training, coaching, and community that 1,200+ ADTV hosts use — at $99/month. Build your brand. Step on camera when you're ready.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@400;600;700;900&family=Roboto+Slab:ital,wght@0,400;1,400;1,500&display=swap">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components/header.css">
+  <link rel="stylesheet" href="assets/css/components/footer.css">
+  <link rel="stylesheet" href="assets/css/components/hero.css">
+  <link rel="stylesheet" href="assets/css/components/floating-card.css">
+  <link rel="stylesheet" href="assets/css/components/promo-block.css">
+  <link rel="stylesheet" href="assets/css/components/faq.css">
+  <link rel="stylesheet" href="assets/css/components/reveal.css">
+
+  <style>
+    /* Page-local: pricing block */
+    .e-pricing {
+      max-width: 32rem;
+      margin-inline: auto;
+      background: var(--color-bg);
+      border: 1px solid var(--color-divider);
+      border-radius: var(--radius-card);
+      padding: var(--space-2xl);
+      box-shadow: var(--shadow-card);
+      text-align: center;
+    }
+    .e-pricing__eyebrow {
+      display: inline-block;
+      margin-bottom: var(--space-md);
+    }
+    .e-pricing__price {
+      font-family: var(--font-display);
+      color: var(--color-ink);
+      line-height: 0.95;
+      letter-spacing: -0.005em;
+    }
+    .e-pricing__price-amount {
+      font-size: clamp(4rem, 3rem + 4vw, 6rem);
+    }
+    .e-pricing__price-cycle {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: var(--tracking-eyebrow);
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      margin-top: var(--space-xs);
+    }
+    .e-pricing__includes {
+      text-align: left;
+      margin: var(--space-xl) 0;
+      padding: var(--space-lg) 0;
+      border-top: 1px solid var(--color-divider);
+      border-bottom: 1px solid var(--color-divider);
+    }
+    .e-pricing__includes ul {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .e-pricing__includes li {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      font-size: 0.95rem;
+    }
+    .e-pricing__check {
+      flex: 0 0 22px;
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: var(--color-success-soft);
+      color: var(--color-success);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      font-weight: 900;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="e-header" data-e-header>
+  <div class="container e-header__inner">
+    <a href="index.html" class="e-header__brand" aria-label="American Dream Media — Home">
+      <span>AMERICAN&nbsp;DREAM</span>
+      <span class="e-header__brand-mark">MEDIA</span>
+    </a>
+
+    <nav class="e-header__nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="media-ai.html" class="is-active">Media AI</a>
+      <a href="#" data-stub>Learn More</a>
+    </nav>
+
+    <a href="#join" class="btn btn--primary btn--sm e-header__cta">Join MediaAI</a>
+
+    <button type="button" class="e-header__burger" aria-label="Open menu" data-e-drawer-open>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<div class="e-drawer" data-e-drawer aria-hidden="true">
+  <div class="e-drawer__panel">
+    <button type="button" class="e-drawer__close" aria-label="Close menu" data-e-drawer-close>×</button>
+    <nav class="e-drawer__nav" aria-label="Mobile main">
+      <a href="index.html">Home</a>
+      <a href="media-ai.html">Media AI</a>
+      <a href="#" data-stub>Learn More About American Dream Media</a>
+    </nav>
+    <a href="#join" class="btn btn--primary e-drawer__cta">Join MediaAI</a>
+  </div>
+</div>
+
+<main>
+
+<!-- ============================================================
+     1. HERO — Media AI variant (split with Member card)
+     Per change-plan §4.
+     ============================================================ -->
+<section class="e-hero e-hero--media-ai" aria-label="Media AI — hero">
+  <div class="container e-hero__inner">
+
+    <div class="e-hero__copy">
+      <span class="t-eyebrow e-hero__eyebrow adtv-reveal">Membership · Path A</span>
+
+      <h1 class="e-hero__headline adtv-reveal">
+        <span class="t-display">Not ready for</span>
+        <span class="t-display">the full network?</span>
+        <span class="t-display t-display--accent">Start here.</span>
+      </h1>
+
+      <p class="e-hero__lead adtv-reveal" data-copy="lori">
+        Get the same marketing training, coaching, and community that 1,200+ American
+        Dream hosts use &mdash; at a fraction of the cost. Build your brand now. Step
+        on camera when you&rsquo;re ready. <span style="color:var(--color-text-muted)">[LORI &mdash; final wording]</span>
+      </p>
+
+      <div class="e-hero__ctas adtv-reveal">
+        <a href="#join" class="btn btn--primary btn--lg">Join MediaAI &mdash; $99/month</a>
+        <a href="#" class="btn btn--ghost btn--lg" data-stub>Book a Free Call</a>
+      </div>
+    </div>
+
+    <div class="e-hero__visual adtv-reveal">
+      <article class="e-floating-card e-floating-card--member">
+        <span class="pill pill--brand e-floating-card__pill-tl">Member</span>
+
+        <div class="e-floating-card__head">
+          <h2 class="e-floating-card__title">Media&nbsp;AI</h2>
+          <span class="e-floating-card__subtitle">Media + Marketing + AI + Real Estate</span>
+        </div>
+
+        <ul class="e-floating-card__check-list">
+          <li>
+            <span class="e-floating-card__check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9 10 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Marketing Training
+          </li>
+          <li>
+            <span class="e-floating-card__check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9 10 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Community Access
+          </li>
+          <li>
+            <span class="e-floating-card__check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9 10 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Weekly Coaching
+          </li>
+          <li>
+            <span class="e-floating-card__check" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.8 9 10 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            Content Templates
+          </li>
+        </ul>
+
+        <span class="pill pill--success e-floating-card__pill-br">
+          <span style="width:6px;height:6px;border-radius:50%;background:var(--color-success);display:inline-block;"></span>
+          Active
+        </span>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     2. TAGLINE STRIP — per change-plan §4
+     ============================================================ -->
+<div class="container">
+  <div class="tagline-strip adtv-reveal">
+    <span>Media</span>
+    <span class="tagline-strip__dot" aria-hidden="true"></span>
+    <span>Marketing</span>
+    <span class="tagline-strip__dot" aria-hidden="true"></span>
+    <span style="color:var(--color-brand);">AI</span>
+    <span class="tagline-strip__dot" aria-hidden="true"></span>
+    <span>Real Estate</span>
+  </div>
+  <hr class="divider">
+</div>
+
+<!-- ============================================================
+     3. VALUE PROPS — 3-up FloatingCards
+     ============================================================ -->
+<section class="section" aria-label="What's inside Media AI">
+  <div class="container">
+    <div class="section__head adtv-reveal">
+      <span class="t-eyebrow">What&rsquo;s inside</span>
+      <h2>Three pillars.<br>One membership.</h2>
+      <p class="t-lead">The same playbook the network runs on, packaged for solo agents who want the brand without the camera &mdash; yet.</p>
+    </div>
+
+    <div class="grid grid--3" data-reveal-group>
+
+      <article class="e-floating-card e-floating-card--value adtv-reveal">
+        <span class="e-floating-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+        </span>
+        <h3 class="e-floating-card__title">Marketing Training</h3>
+        <p class="e-floating-card__body" data-copy="lori">
+          [LORI &mdash; one paragraph. The brand-building craft that turns local agents into
+          recognizable market authorities. Modules, templates, weekly drops.]
+        </p>
+      </article>
+
+      <article class="e-floating-card e-floating-card--value adtv-reveal">
+        <span class="e-floating-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><circle cx="17" cy="9" r="3"/><path d="M3 21v-1a6 6 0 0 1 12 0v1"/><path d="M14 21v-1a4 4 0 0 1 7 0v1"/></svg>
+        </span>
+        <h3 class="e-floating-card__title">Community Access</h3>
+        <p class="e-floating-card__body" data-copy="lori">
+          [LORI &mdash; one paragraph. Private community of 1,200+ hosts and members.
+          Threads, weekly events, peer mastermind cells.]
+        </p>
+      </article>
+
+      <article class="e-floating-card e-floating-card--value adtv-reveal">
+        <span class="e-floating-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/></svg>
+        </span>
+        <h3 class="e-floating-card__title">Weekly Coaching</h3>
+        <p class="e-floating-card__body" data-copy="lori">
+          [LORI &mdash; one paragraph. Live coaching with the team that produces the shows.
+          Bring your work, get feedback, leave with the next step.]
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     4. PRICING — single $99/mo tier (Starter/Growth/Pro removed §4)
+     ============================================================ -->
+<section class="section section--elevated" id="join" aria-label="Pricing">
+  <div class="container">
+    <div class="section__head adtv-reveal">
+      <span class="t-eyebrow">Pricing</span>
+      <h2>One tier.<br>No upsells.</h2>
+      <p class="t-lead">Cancel any time. Step on camera when you&rsquo;re ready &mdash; the host route is by conversation, not application.</p>
+    </div>
+
+    <div class="e-pricing adtv-reveal">
+      <span class="pill pill--brand e-pricing__eyebrow">Media&nbsp;AI Membership</span>
+
+      <div class="e-pricing__price">
+        <span class="e-pricing__price-amount">$99</span>
+        <span class="e-pricing__price-cycle">per month</span>
+      </div>
+
+      <div class="e-pricing__includes">
+        <ul>
+          <li><span class="e-pricing__check">✓</span> Marketing training library &amp; weekly drops</li>
+          <li><span class="e-pricing__check">✓</span> Private community of 1,200+ hosts &amp; members</li>
+          <li><span class="e-pricing__check">✓</span> Live weekly coaching with the production team</li>
+          <li><span class="e-pricing__check">✓</span> Content templates &amp; brand asset library</li>
+          <li><span class="e-pricing__check">✓</span> Cancel any time</li>
+        </ul>
+      </div>
+
+      <div class="cluster" style="justify-content:center;">
+        <a href="#" class="btn btn--primary btn--lg" data-stub>Join MediaAI &mdash; $99/month</a>
+      </div>
+
+      <p class="t-eyebrow" style="margin-top:var(--space-md);color:var(--color-text-faint);">
+        Secure checkout · PayTrace
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. FOUNDER CARD — Craig quote per change-plan §4
+     ============================================================ -->
+<section class="section" aria-label="Founder">
+  <div class="container container--narrow">
+    <article class="e-floating-card e-floating-card--quote adtv-reveal" data-reveal-group>
+      <span class="t-eyebrow adtv-reveal" style="display:inline-block;margin-bottom:var(--space-lg);">Founder</span>
+      <blockquote class="adtv-reveal">
+        You can&rsquo;t gain market share without being a great marketer.
+      </blockquote>
+      <div class="cluster adtv-reveal" style="gap:var(--space-md);">
+        <div style="width:56px;height:56px;border-radius:50%;overflow:hidden;background:var(--color-brand-soft);">
+          <img src="assets/img/craig-sewing.png" alt="Craig Sewing" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <cite>Craig Sewing &mdash; Founder, American Dream Media</cite>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. FAQ
+     ============================================================ -->
+<section class="section section--band" aria-label="FAQ">
+  <div class="container">
+    <div class="section__head adtv-reveal">
+      <span class="t-eyebrow">Common Questions</span>
+      <h2>About the membership.</h2>
+    </div>
+
+    <div class="e-faq" data-e-faq="single">
+
+      <div class="e-faq__item adtv-reveal">
+        <button class="e-faq__trigger" type="button">
+          <span data-copy="lori">[LORI Q1 &mdash; what does Media AI include?]</span>
+          <span class="e-faq__icon" aria-hidden="true"></span>
+        </button>
+        <div class="e-faq__panel"><div class="e-faq__panel-inner">
+          <div class="e-faq__answer" data-copy="lori">
+            <p>[LORI A1 &mdash; restate the four pillars: training, community, coaching, templates.
+            Reinforce the &ldquo;same playbook the hosts run on&rdquo; framing.]</p>
+          </div>
+        </div></div>
+      </div>
+
+      <div class="e-faq__item adtv-reveal">
+        <button class="e-faq__trigger" type="button">
+          <span data-copy="lori">[LORI Q2 &mdash; can I cancel?]</span>
+          <span class="e-faq__icon" aria-hidden="true"></span>
+        </button>
+        <div class="e-faq__panel"><div class="e-faq__panel-inner">
+          <div class="e-faq__answer" data-copy="lori">
+            <p>[LORI A2 &mdash; cancel any time, month-to-month. Keep tone calm and confident.]</p>
+          </div>
+        </div></div>
+      </div>
+
+      <div class="e-faq__item adtv-reveal">
+        <button class="e-faq__trigger" type="button">
+          <span data-copy="lori">[LORI Q3 &mdash; how is this different from being a host on the shows?]</span>
+          <span class="e-faq__icon" aria-hidden="true"></span>
+        </button>
+        <div class="e-faq__panel"><div class="e-faq__panel-inner">
+          <div class="e-faq__answer" data-copy="lori">
+            <p>[LORI A3 &mdash; Media AI is the accessible entry tier. The host route is selective and
+            consultative. Both share the same playbook.]</p>
+          </div>
+        </div></div>
+      </div>
+
+      <div class="e-faq__item adtv-reveal">
+        <button class="e-faq__trigger" type="button">
+          <span data-copy="lori">[LORI Q4 &mdash; will I be on TV?]</span>
+          <span class="e-faq__icon" aria-hidden="true"></span>
+        </button>
+        <div class="e-faq__panel"><div class="e-faq__panel-inner">
+          <div class="e-faq__answer" data-copy="lori">
+            <p>[LORI A4 &mdash; build the brand first. Camera is downstream. Honest, no overpromising.]</p>
+          </div>
+        </div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. BOTTOM CTA — single Join MediaAI per change-plan §4
+     ============================================================ -->
+<section aria-label="Join Media AI">
+  <div class="e-promo e-promo--ink e-promo--cta-band adtv-reveal">
+    <div class="container">
+      <div class="e-promo__inner">
+        <span class="t-eyebrow e-promo__eyebrow">Membership · $99/month</span>
+        <h2 class="e-promo__headline" style="color:#fff;">Build your brand now.<br>Step on camera when you&rsquo;re ready.</h2>
+        <div class="e-promo__ctas">
+          <a href="#join" class="btn btn--primary btn--lg">Join MediaAI</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="e-footer">
+  <div class="container">
+    <div class="e-footer__top">
+      <div>
+        <div class="e-footer__brand">
+          <span class="e-footer__brand-line">American Dream</span>
+          <span class="e-footer__brand-line e-footer__brand-line--accent">Media</span>
+        </div>
+        <p class="e-footer__tagline">
+          The production house behind a national network of real-estate-led shows.
+          Media + Marketing + AI + Real Estate.
+        </p>
+        <div class="e-footer__social" aria-label="Social">
+          <a href="#" data-stub aria-label="Instagram"><span style="font-family:var(--font-display);font-size:0.95rem;">IG</span></a>
+          <a href="#" data-stub aria-label="LinkedIn"><span style="font-family:var(--font-display);font-size:0.95rem;">IN</span></a>
+          <a href="#" data-stub aria-label="YouTube"><span style="font-family:var(--font-display);font-size:0.95rem;">YT</span></a>
+        </div>
+      </div>
+
+      <div class="e-footer__group">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="media-ai.html">Media AI</a></li>
+          <li><a href="#" data-stub>Learn More About ADM</a></li>
+        </ul>
+      </div>
+
+      <div class="e-footer__group">
+        <h4>Watch</h4>
+        <ul>
+          <li><a href="#" data-stub>YouTube</a></li>
+          <li><a href="#" data-stub>Roku</a></li>
+          <li><a href="#" data-stub>Fire TV</a></li>
+          <li><a href="#" data-stub>Samsung TV</a></li>
+        </ul>
+      </div>
+
+      <div class="e-footer__group">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@americandreammedia.ai">hello@americandreammedia.ai</a></li>
+          <li><a href="#" data-stub>Press inquiries</a></li>
+          <li><a href="#" data-stub>Careers</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="e-footer__bottom">
+      <span>&copy; <span id="year">2026</span> American Dream Media. All rights reserved.</span>
+      <ul class="e-footer__legal">
+        <li><a href="#" data-stub>Privacy</a></li>
+        <li><a href="#" data-stub>Terms</a></li>
+        <li><a href="#" data-stub>Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="assets/js/nav.js" defer></script>
+<script src="assets/js/reveal.js" defer></script>
+<script src="assets/js/faq.js" defer></script>
+</body>
+</html>

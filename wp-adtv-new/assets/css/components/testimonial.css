@@ -1,0 +1,111 @@
+/* TestimonialPulls — vertical serif pull-quotes, host name + market eyebrow */
+
+.e-testimonials {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+@media (min-width: 880px) {
+  .e-testimonials { grid-template-columns: repeat(3, 1fr); }
+}
+
+.e-testimonial {
+  position: relative;
+  padding: var(--space-xl) 0;
+  border-top: 1px solid var(--color-divider);
+}
+
+.e-testimonial__mark {
+  font-family: var(--font-serif);
+  font-size: 4rem;
+  line-height: 0.6;
+  color: var(--color-brand);
+  margin-bottom: var(--space-sm);
+  display: block;
+}
+
+.e-testimonial__quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.25rem);
+  line-height: var(--lh-snug);
+  color: var(--color-ink);
+  margin-bottom: var(--space-lg);
+}
+
+.e-testimonial__cite {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.e-testimonial__avatar {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: var(--color-brand-soft);
+  overflow: hidden;
+}
+
+.e-testimonial__avatar img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+
+.e-testimonial__meta {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 700;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.e-testimonial__meta strong {
+  display: block;
+  color: var(--color-ink);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+/* Single pull-quote band (e.g. Craig on Home) */
+.e-pullquote {
+  text-align: center;
+  max-width: 56rem;
+  margin-inline: auto;
+}
+
+.e-pullquote blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem);
+  line-height: var(--lh-snug);
+  color: var(--color-ink);
+  margin: 0 0 var(--space-lg);
+  position: relative;
+  padding-inline: var(--space-xl);
+}
+
+.e-pullquote blockquote::before,
+.e-pullquote blockquote::after {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  line-height: 0;
+  position: relative;
+  top: 0.4em;
+  color: var(--color-brand);
+  opacity: 0.5;
+}
+
+.e-pullquote blockquote::before { content: "\201C"; margin-right: 0.1em; }
+.e-pullquote blockquote::after { content: "\201D"; margin-left: 0.1em; }
+
+.e-pullquote cite {
+  font-style: normal;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 700;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}

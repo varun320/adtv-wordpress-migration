@@ -1,0 +1,83 @@
+/* PlatformGrid — bordered tile per logo, hover-lift, linked */
+
+.e-platform-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+@media (min-width: 600px) {
+  .e-platform-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 880px) {
+  .e-platform-grid {
+    grid-template-columns: repeat(6, 1fr);
+    gap: var(--space-md);
+  }
+}
+
+.e-platform-tile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  background: var(--color-bg);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  transition: transform var(--duration-normal) var(--ease-out),
+              box-shadow var(--duration-normal) var(--ease-out),
+              border-color var(--duration-normal) var(--ease-out);
+  text-decoration: none;
+}
+
+.e-platform-tile:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-brand-soft);
+  box-shadow: var(--shadow-card);
+}
+
+.e-platform-tile img {
+  max-width: 70%;
+  max-height: 50%;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.72;
+  transition: filter var(--duration-normal) var(--ease-out),
+              opacity var(--duration-normal) var(--ease-out);
+}
+
+.e-platform-tile:hover img {
+  filter: grayscale(0);
+  opacity: 1;
+}
+
+.e-platform-tile__label {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.02em;
+  color: var(--color-ink);
+  text-transform: uppercase;
+}
+
+.e-platform-tile--pending {
+  border-style: dashed;
+  border-color: var(--color-divider-strong);
+}
+
+.e-platform-tile--pending::before {
+  content: "PENDING";
+  position: absolute;
+  top: var(--space-xs);
+  right: var(--space-xs);
+  font-family: var(--font-body);
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: var(--tracking-eyebrow);
+  color: var(--color-text-muted);
+  background: var(--color-bg);
+  padding: 0.15rem 0.4rem;
+  border-radius: var(--radius-sm);
+}

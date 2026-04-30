@@ -1,0 +1,106 @@
+/* EditorialPromoBlock — section-width promo with hierarchy-swappable dual CTAs */
+
+.e-promo {
+  position: relative;
+  padding: clamp(2rem, 1rem + 4vw, 4rem);
+  border-radius: var(--radius-card);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-divider);
+  overflow: hidden;
+}
+
+.e-promo--ink {
+  background: var(--color-ink);
+  border-color: transparent;
+  color: #fff;
+}
+
+.e-promo--ink h2,
+.e-promo--ink .t-display { color: #fff; }
+
+.e-promo--ink .t-eyebrow { color: var(--color-brand-light); }
+
+.e-promo--ink .e-promo__lead { color: rgba(255, 255, 255, 0.78); }
+
+.e-promo--soft {
+  background: var(--color-brand-soft);
+  border-color: transparent;
+}
+
+.e-promo__inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 880px) {
+  .e-promo__inner {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--space-2xl);
+  }
+}
+
+.e-promo__eyebrow { margin-bottom: var(--space-md); display: inline-block; }
+
+.e-promo__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-headline);
+  text-transform: uppercase;
+  color: var(--color-ink);
+  margin-bottom: var(--space-md);
+}
+
+.e-promo__lead {
+  font-family: var(--font-body);
+  font-size: var(--text-lead);
+  line-height: var(--lh-relaxed);
+  color: var(--color-text);
+  margin-bottom: var(--space-xl);
+  max-width: 32rem;
+}
+
+.e-promo__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.e-promo__visual {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-brand-soft);
+}
+
+.e-promo__visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Bottom CTA band — full-bleed dark, single section */
+.e-promo--cta-band {
+  border-radius: 0;
+  padding-block: var(--space-3xl);
+  text-align: center;
+}
+
+.e-promo--cta-band .e-promo__inner {
+  grid-template-columns: 1fr;
+  text-align: center;
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+.e-promo--cta-band .e-promo__lead {
+  margin-inline: auto;
+  margin-bottom: var(--space-xl);
+}
+
+.e-promo--cta-band .e-promo__ctas { justify-content: center; }
