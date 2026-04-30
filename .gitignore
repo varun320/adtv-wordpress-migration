@@ -1,0 +1,43 @@
+# Local environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Python runtime/cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Pytest/testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Session and runtime cache
+*.session
+*.cache
+.cache/
+*.cookies
+cookies.txt
+
+# IDE/editor cache
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS/system files
+.DS_Store
+Thumbs.db
+
+wp-export
+# wp-fix has lots of generated artifacts (draft_pages/, v2_pages/, screenshots),
+# so we ignore *contents* but selectively unignore the new Phase 2 source code.
+wp-fix/*
+!wp-fix/v2/
+!wp-fix/build_v2_*.py
+
+
+
