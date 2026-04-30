@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="assets/css/components/hero.css">
   <link rel="stylesheet" href="assets/css/components/floating-card.css">
   <link rel="stylesheet" href="assets/css/components/promo-block.css">
+  <link rel="stylesheet" href="assets/css/components/testimonial.css">
   <link rel="stylesheet" href="assets/css/components/faq.css">
   <link rel="stylesheet" href="assets/css/components/reveal.css">
 
@@ -32,6 +33,7 @@
       padding: var(--space-2xl);
       box-shadow: var(--shadow-card);
       text-align: center;
+      position: relative;
     }
     .e-pricing__eyebrow {
       display: inline-block;
@@ -218,48 +220,69 @@
 </div>
 
 <!-- ============================================================
-     3. VALUE PROPS — 3-up FloatingCards
+     3. FEATURES — 6 numbered FloatingCards
      ============================================================ -->
 <section class="section" aria-label="What's inside Media AI">
   <div class="container">
     <div class="section__head adtv-reveal">
       <span class="t-eyebrow">What&rsquo;s inside</span>
-      <h2>Three pillars.<br>One membership.</h2>
+      <h2>Six pillars.<br>One membership.</h2>
       <p class="t-lead">The same playbook the network runs on, packaged for solo agents who want the brand without the camera &mdash; yet.</p>
     </div>
 
     <div class="grid grid--3" data-reveal-group>
 
-      <article class="e-floating-card e-floating-card--value adtv-reveal">
-        <span class="e-floating-card__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
-        </span>
-        <h3 class="e-floating-card__title">Marketing Training</h3>
+      <article class="e-floating-card e-floating-card--numbered adtv-reveal">
+        <span class="e-floating-card__num" aria-hidden="true">01</span>
+        <h3 class="e-floating-card__title">Marketing Playbook</h3>
         <p class="e-floating-card__body" data-copy="lori">
-          [LORI &mdash; one paragraph. The brand-building craft that turns local agents into
-          recognizable market authorities. Modules, templates, weekly drops.]
+          [LORI &mdash; brand-building craft. The modules, templates, and weekly drops
+          that turn local agents into recognizable market authorities.]
         </p>
       </article>
 
-      <article class="e-floating-card e-floating-card--value adtv-reveal">
-        <span class="e-floating-card__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><circle cx="17" cy="9" r="3"/><path d="M3 21v-1a6 6 0 0 1 12 0v1"/><path d="M14 21v-1a4 4 0 0 1 7 0v1"/></svg>
-        </span>
+      <article class="e-floating-card e-floating-card--numbered adtv-reveal">
+        <span class="e-floating-card__num" aria-hidden="true">02</span>
+        <h3 class="e-floating-card__title">Content Library</h3>
+        <p class="e-floating-card__body" data-copy="lori">
+          [LORI &mdash; on-brand templates: scripts, captions, thumbnails, ad creative.
+          Production-house-grade assets that ship in minutes, not days.]
+        </p>
+      </article>
+
+      <article class="e-floating-card e-floating-card--numbered adtv-reveal">
+        <span class="e-floating-card__num" aria-hidden="true">03</span>
         <h3 class="e-floating-card__title">Community Access</h3>
         <p class="e-floating-card__body" data-copy="lori">
-          [LORI &mdash; one paragraph. Private community of 1,200+ hosts and members.
-          Threads, weekly events, peer mastermind cells.]
+          [LORI &mdash; private community of 1,200+ hosts and members. Threads, weekly
+          events, peer mastermind cells.]
         </p>
       </article>
 
-      <article class="e-floating-card e-floating-card--value adtv-reveal">
-        <span class="e-floating-card__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/></svg>
-        </span>
+      <article class="e-floating-card e-floating-card--numbered adtv-reveal">
+        <span class="e-floating-card__num" aria-hidden="true">04</span>
         <h3 class="e-floating-card__title">Weekly Coaching</h3>
         <p class="e-floating-card__body" data-copy="lori">
-          [LORI &mdash; one paragraph. Live coaching with the team that produces the shows.
-          Bring your work, get feedback, leave with the next step.]
+          [LORI &mdash; live coaching with the team that produces the shows. Bring your
+          work, get feedback, leave with the next step.]
+        </p>
+      </article>
+
+      <article class="e-floating-card e-floating-card--numbered adtv-reveal">
+        <span class="e-floating-card__num" aria-hidden="true">05</span>
+        <h3 class="e-floating-card__title">Brand Dashboard</h3>
+        <p class="e-floating-card__body" data-copy="lori">
+          [LORI &mdash; one place for your brand assets, scheduled posts, and progress.
+          Built around the brand, not the busywork.]
+        </p>
+      </article>
+
+      <article class="e-floating-card e-floating-card--numbered adtv-reveal">
+        <span class="e-floating-card__num" aria-hidden="true">06</span>
+        <h3 class="e-floating-card__title">Fast-Track Path</h3>
+        <p class="e-floating-card__body" data-copy="lori">
+          [LORI &mdash; for the small fraction who want the camera too: a clear, consultative
+          path from Media AI member to host conversation. By invitation, not application.]
         </p>
       </article>
 
@@ -268,9 +291,66 @@
 </section>
 
 <!-- ============================================================
-     4. PRICING — single $99/mo tier (Starter/Growth/Pro removed §4)
+     4. COMPARE — Path A (Media AI) vs Path B (Network) per change-plan §4
      ============================================================ -->
-<section class="section section--elevated" id="join" aria-label="Pricing">
+<section class="section section--elevated" aria-label="Compare paths">
+  <div class="container">
+    <div class="section__head adtv-reveal">
+      <span class="t-eyebrow">Two Paths</span>
+      <h2>Pick the one<br>that fits today.</h2>
+      <p class="t-lead">Both paths share the same playbook. One is open to anyone, the other is selective.</p>
+    </div>
+
+    <div class="e-compare" data-reveal-group>
+
+      <article class="e-compare__card e-compare__card--primary adtv-reveal">
+        <div class="e-compare__head">
+          <span class="t-eyebrow t-brand">Path A · Open</span>
+          <h3 class="e-compare__title">Media AI Membership</h3>
+          <p class="e-compare__price"><strong>$99</strong>&nbsp;/ month · Cancel any time</p>
+        </div>
+
+        <ul class="e-compare__list">
+          <li><span class="e-compare__check">✓</span> Marketing playbook &amp; weekly drops</li>
+          <li><span class="e-compare__check">✓</span> Content templates &amp; brand asset library</li>
+          <li><span class="e-compare__check">✓</span> Private community of 1,200+ hosts &amp; members</li>
+          <li><span class="e-compare__check">✓</span> Live weekly coaching with the production team</li>
+          <li><span class="e-compare__check">✓</span> Brand dashboard</li>
+          <li><span class="e-compare__neutral">—</span> National TV airtime</li>
+          <li><span class="e-compare__neutral">—</span> Production crew on the ground</li>
+        </ul>
+
+        <a href="#join" class="btn btn--primary">Join MediaAI</a>
+      </article>
+
+      <article class="e-compare__card adtv-reveal">
+        <div class="e-compare__head">
+          <span class="t-eyebrow">Path B · Selective</span>
+          <h3 class="e-compare__title">American Dream Network</h3>
+          <p class="e-compare__price">By conversation · Discovery call</p>
+        </div>
+
+        <ul class="e-compare__list">
+          <li><span class="e-compare__check">✓</span> Everything in Media AI</li>
+          <li><span class="e-compare__check">✓</span> National TV airtime on shows</li>
+          <li><span class="e-compare__check">✓</span> Production crew on the ground in your market</li>
+          <li><span class="e-compare__check">✓</span> Editorial featured-host positioning</li>
+          <li><span class="e-compare__check">✓</span> Network of top-performing peers</li>
+          <li><span class="e-compare__neutral">—</span> Open enrollment</li>
+          <li><span class="e-compare__neutral">—</span> Self-serve checkout</li>
+        </ul>
+
+        <a href="#" class="btn btn--ghost" data-stub>Learn More About ADM</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. PRICING — single $99/mo tier (Starter/Growth/Pro removed per §4)
+     ============================================================ -->
+<section class="section" id="join" aria-label="Pricing">
   <div class="container">
     <div class="section__head adtv-reveal">
       <span class="t-eyebrow">Pricing</span>
@@ -288,10 +368,11 @@
 
       <div class="e-pricing__includes">
         <ul>
-          <li><span class="e-pricing__check">✓</span> Marketing training library &amp; weekly drops</li>
+          <li><span class="e-pricing__check">✓</span> Marketing playbook &amp; weekly training drops</li>
+          <li><span class="e-pricing__check">✓</span> Content templates &amp; brand asset library</li>
           <li><span class="e-pricing__check">✓</span> Private community of 1,200+ hosts &amp; members</li>
           <li><span class="e-pricing__check">✓</span> Live weekly coaching with the production team</li>
-          <li><span class="e-pricing__check">✓</span> Content templates &amp; brand asset library</li>
+          <li><span class="e-pricing__check">✓</span> Brand dashboard</li>
           <li><span class="e-pricing__check">✓</span> Cancel any time</li>
         </ul>
       </div>
@@ -308,7 +389,109 @@
 </section>
 
 <!-- ============================================================
-     5. FOUNDER CARD — Craig quote per change-plan §4
+     6. TESTIMONIALS — featured personalities + 3 host pulls
+     Mix of recognizable names and members.
+     ============================================================ -->
+<section class="section section--band" aria-label="What members say">
+  <div class="container">
+    <div class="section__head section__head--left adtv-reveal" style="text-align:left;">
+      <span class="t-eyebrow">Voices from the Network</span>
+      <h2>What members say.</h2>
+      <p class="t-lead">Some you&rsquo;ll recognize. Most are local agents who built recognizable brands.</p>
+    </div>
+
+    <div class="e-testimonials" data-reveal-group>
+
+      <article class="e-testimonial adtv-reveal">
+        <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
+        <p class="e-testimonial__quote" data-copy="lori">
+          [LORI &mdash; Grant Cardone-style endorsement of marketing-first thinking. Brand-led.]
+        </p>
+        <div class="e-testimonial__cite">
+          <div class="e-testimonial__avatar"><img src="assets/img/featured-grant.png" alt=""></div>
+          <div class="e-testimonial__meta">
+            <strong>Grant Cardone</strong>
+            Cardone Capital
+          </div>
+        </div>
+      </article>
+
+      <article class="e-testimonial adtv-reveal">
+        <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
+        <p class="e-testimonial__quote" data-copy="lori">
+          [LORI &mdash; Tom Ferry-style endorsement of the production craft.]
+        </p>
+        <div class="e-testimonial__cite">
+          <div class="e-testimonial__avatar"><img src="assets/img/featured-tom.jpg" alt=""></div>
+          <div class="e-testimonial__meta">
+            <strong>Tom Ferry</strong>
+            Ferry International
+          </div>
+        </div>
+      </article>
+
+      <article class="e-testimonial adtv-reveal">
+        <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
+        <p class="e-testimonial__quote" data-copy="lori">
+          [LORI &mdash; Ryan Serhant-style endorsement of the brand-as-leverage thesis.]
+        </p>
+        <div class="e-testimonial__cite">
+          <div class="e-testimonial__avatar"><img src="assets/img/featured-ryan.webp" alt=""></div>
+          <div class="e-testimonial__meta">
+            <strong>Ryan Serhant</strong>
+            SERHANT.
+          </div>
+        </div>
+      </article>
+
+      <article class="e-testimonial adtv-reveal">
+        <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
+        <p class="e-testimonial__quote" data-copy="lori">
+          [LORI &mdash; member testimonial: started Media AI, built brand, eventually had host conversation.]
+        </p>
+        <div class="e-testimonial__cite">
+          <div class="e-testimonial__avatar"><img src="assets/img/host-tara.jpg" alt=""></div>
+          <div class="e-testimonial__meta">
+            <strong>Tara Polley</strong>
+            Phoenix, AZ
+          </div>
+        </div>
+      </article>
+
+      <article class="e-testimonial adtv-reveal">
+        <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
+        <p class="e-testimonial__quote" data-copy="lori">
+          [LORI &mdash; member testimonial: weekly coaching as the unlock.]
+        </p>
+        <div class="e-testimonial__cite">
+          <div class="e-testimonial__avatar"><img src="assets/img/host-john.jpg" alt=""></div>
+          <div class="e-testimonial__meta">
+            <strong>John Brink</strong>
+            Grand Rapids, MI
+          </div>
+        </div>
+      </article>
+
+      <article class="e-testimonial adtv-reveal">
+        <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
+        <p class="e-testimonial__quote" data-copy="lori">
+          [LORI &mdash; member testimonial: community / mastermind angle.]
+        </p>
+        <div class="e-testimonial__cite">
+          <div class="e-testimonial__avatar"><img src="assets/img/host-karen.jpeg" alt=""></div>
+          <div class="e-testimonial__meta">
+            <strong>Karen Stone</strong>
+            Austin, TX
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. FOUNDER CARD — Craig quote per change-plan §4
      ============================================================ -->
 <section class="section" aria-label="Founder">
   <div class="container container--narrow">
@@ -328,7 +511,7 @@
 </section>
 
 <!-- ============================================================
-     6. FAQ
+     8. FAQ
      ============================================================ -->
 <section class="section section--band" aria-label="FAQ">
   <div class="container">
@@ -346,8 +529,7 @@
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
           <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A1 &mdash; restate the four pillars: training, community, coaching, templates.
-            Reinforce the &ldquo;same playbook the hosts run on&rdquo; framing.]</p>
+            <p>[LORI A1 &mdash; restate the six pillars: playbook, content, community, coaching, dashboard, fast-track. Reinforce the &ldquo;same playbook the hosts run on&rdquo; framing.]</p>
           </div>
         </div></div>
       </div>
@@ -359,7 +541,7 @@
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
           <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A2 &mdash; cancel any time, month-to-month. Keep tone calm and confident.]</p>
+            <p>[LORI A2 &mdash; cancel any time, month-to-month. Calm and confident tone.]</p>
           </div>
         </div></div>
       </div>
@@ -371,8 +553,7 @@
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
           <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A3 &mdash; Media AI is the accessible entry tier. The host route is selective and
-            consultative. Both share the same playbook.]</p>
+            <p>[LORI A3 &mdash; Media AI is the accessible entry tier. The host route is selective and consultative. Both share the same playbook.]</p>
           </div>
         </div></div>
       </div>
@@ -389,12 +570,36 @@
         </div></div>
       </div>
 
+      <div class="e-faq__item adtv-reveal">
+        <button class="e-faq__trigger" type="button">
+          <span data-copy="lori">[LORI Q5 &mdash; what kind of agent is this for?]</span>
+          <span class="e-faq__icon" aria-hidden="true"></span>
+        </button>
+        <div class="e-faq__panel"><div class="e-faq__panel-inner">
+          <div class="e-faq__answer" data-copy="lori">
+            <p>[LORI A5 &mdash; serious solo agents who want to build a brand. Newer agents who want a head start. Established agents who want better marketing leverage.]</p>
+          </div>
+        </div></div>
+      </div>
+
+      <div class="e-faq__item adtv-reveal">
+        <button class="e-faq__trigger" type="button">
+          <span data-copy="lori">[LORI Q6 &mdash; do I need to be on a team?]</span>
+          <span class="e-faq__icon" aria-hidden="true"></span>
+        </button>
+        <div class="e-faq__panel"><div class="e-faq__panel-inner">
+          <div class="e-faq__answer" data-copy="lori">
+            <p>[LORI A6 &mdash; works for solo agents, teams, and brokerage. The content scales with you.]</p>
+          </div>
+        </div></div>
+      </div>
+
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     7. BOTTOM CTA — single Join MediaAI per change-plan §4
+     9. BOTTOM CTA — single Join MediaAI per change-plan §4
      ============================================================ -->
 <section aria-label="Join Media AI">
   <div class="e-promo e-promo--ink e-promo--cta-band adtv-reveal">

@@ -1,0 +1,104 @@
+/* AudienceSplitter — Hosts vs Viewers, asymmetric editorial split */
+
+.e-splitter {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  position: relative;
+}
+
+@media (min-width: 880px) {
+  .e-splitter {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+  }
+}
+
+.e-splitter__card {
+  position: relative;
+  padding: var(--space-2xl);
+  border-radius: var(--radius-card);
+  background: var(--color-bg);
+  border: 1px solid var(--color-divider);
+  overflow: hidden;
+  transition: transform var(--duration-normal) var(--ease-out),
+              box-shadow var(--duration-normal) var(--ease-out);
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.e-splitter__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-elevated);
+}
+
+.e-splitter__card--ink {
+  background: var(--color-ink);
+  color: #fff;
+  border-color: transparent;
+}
+
+.e-splitter__card--ink::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 90% 0%, rgba(56, 184, 234, 0.22), transparent 50%);
+  pointer-events: none;
+}
+
+.e-splitter__card--ink h3 { color: #fff; }
+.e-splitter__card--ink .e-splitter__lead { color: rgba(255, 255, 255, 0.78); }
+.e-splitter__card--ink .t-eyebrow { color: var(--color-brand-light); }
+
+.e-splitter__num {
+  position: absolute;
+  top: var(--space-lg);
+  right: var(--space-xl);
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 3rem + 4vw, 7rem);
+  line-height: 0.85;
+  color: var(--color-brand-soft);
+  pointer-events: none;
+  letter-spacing: -0.02em;
+}
+
+.e-splitter__card--ink .e-splitter__num {
+  color: rgba(56, 184, 234, 0.18);
+}
+
+.e-splitter__head {
+  position: relative;
+  z-index: 1;
+}
+
+.e-splitter__head .t-eyebrow {
+  margin-bottom: var(--space-md);
+  display: inline-block;
+}
+
+.e-splitter__head h3 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-headline);
+  color: var(--color-ink);
+  text-transform: uppercase;
+  margin-bottom: var(--space-md);
+}
+
+.e-splitter__lead {
+  font-family: var(--font-body);
+  font-size: var(--text-lead);
+  line-height: var(--lh-relaxed);
+  color: var(--color-text);
+  margin-bottom: var(--space-xl);
+  max-width: 28rem;
+}
+
+.e-splitter__cta {
+  position: relative;
+  z-index: 1;
+}

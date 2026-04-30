@@ -1,0 +1,115 @@
+/* HostGrid — 4x2 portrait grid for Featured Hosts, editorial signature pattern
+   Each tile is a 3:4 portrait with a thin frame and a caption that slides up on hover. */
+
+.e-host-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+@media (min-width: 600px) {
+  .e-host-grid { grid-template-columns: repeat(3, 1fr); gap: var(--space-lg); }
+}
+
+@media (min-width: 880px) {
+  .e-host-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+.e-host {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-ink);
+  cursor: pointer;
+  isolation: isolate;
+  display: block;
+}
+
+.e-host img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-slow) var(--ease-out),
+              filter var(--duration-slow) var(--ease-out);
+  filter: grayscale(20%) contrast(1.02);
+}
+
+.e-host:hover img {
+  transform: scale(1.04);
+  filter: none;
+}
+
+.e-host::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(10, 27, 46, 0.85) 100%);
+  z-index: 1;
+  pointer-events: none;
+  transition: opacity var(--duration-normal) var(--ease-out);
+}
+
+.e-host__caption {
+  position: absolute;
+  left: var(--space-md);
+  right: var(--space-md);
+  bottom: var(--space-md);
+  z-index: 2;
+  color: #fff;
+  transform: translateY(28px);
+  transition: transform var(--duration-normal) var(--ease-out);
+}
+
+.e-host:hover .e-host__caption,
+.e-host:focus-visible .e-host__caption {
+  transform: translateY(0);
+}
+
+.e-host__name {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1rem + 0.6vw, 1.6rem);
+  line-height: var(--lh-tight);
+  letter-spacing: 0.01em;
+  color: #fff;
+  text-transform: uppercase;
+  display: block;
+}
+
+.e-host__market {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  margin-top: 0.15rem;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity var(--duration-normal) var(--ease-out),
+              transform var(--duration-normal) var(--ease-out);
+  transition-delay: 80ms;
+  display: block;
+}
+
+.e-host:hover .e-host__market,
+.e-host:focus-visible .e-host__market {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Featured personalities row — wider portraits */
+.e-host--feature {
+  aspect-ratio: 1 / 1;
+}
+
+.e-host--feature .e-host__caption {
+  transform: none;
+}
+
+.e-host--feature .e-host__market {
+  opacity: 1;
+  transform: none;
+}

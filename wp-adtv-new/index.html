@@ -16,8 +16,12 @@
   <link rel="stylesheet" href="assets/css/components/header.css">
   <link rel="stylesheet" href="assets/css/components/footer.css">
   <link rel="stylesheet" href="assets/css/components/hero.css">
+  <link rel="stylesheet" href="assets/css/components/credibility.css">
+  <link rel="stylesheet" href="assets/css/components/splitter.css">
+  <link rel="stylesheet" href="assets/css/components/marquee.css">
   <link rel="stylesheet" href="assets/css/components/floating-card.css">
   <link rel="stylesheet" href="assets/css/components/platform-grid.css">
+  <link rel="stylesheet" href="assets/css/components/host-grid.css">
   <link rel="stylesheet" href="assets/css/components/promo-block.css">
   <link rel="stylesheet" href="assets/css/components/testimonial.css">
   <link rel="stylesheet" href="assets/css/components/faq.css">
@@ -64,7 +68,7 @@
 <main>
 
 <!-- ============================================================
-     1. HERO — Home variant
+     1. HERO — split, calm photo right (per change-plan §3 — no looping video)
      ============================================================ -->
 <section class="e-hero" aria-label="Hero">
   <div class="e-hero__backdrop" aria-hidden="true"></div>
@@ -80,8 +84,8 @@
       </h1>
 
       <p class="e-hero__lead adtv-reveal" data-copy="lori">
-        [LORI — opening lead. Pattern: a calm value statement that explains who we are
-        without leaning on the CTAs to do the work. Reference: change-plan §3 hero requirement.]
+        [LORI &mdash; opening lead. Pattern: a calm value statement that explains who we are
+        without leaning on the CTAs to do the work. Reference: change-plan §3.]
       </p>
 
       <div class="e-hero__ctas adtv-reveal">
@@ -96,7 +100,7 @@
       </div>
     </div>
 
-    <div class="e-hero__visual adtv-reveal" data-reveal-group>
+    <div class="e-hero__visual adtv-reveal">
       <img src="assets/img/hero-bg.webp" alt="On-set production still — American Dream Media" loading="eager" fetchpriority="high">
       <span class="e-hero__visual-caption">On set · Studio A</span>
     </div>
@@ -105,43 +109,219 @@
 </section>
 
 <!-- ============================================================
-     2. CRAIG PULL-QUOTE BAND
+     2. CREDIBILITY BAR — awards + small network logo strip
      ============================================================ -->
-<section class="section section--soft" aria-label="Founder quote">
-  <div class="container container--narrow">
-    <div class="e-pullquote adtv-reveal">
-      <blockquote>
-        You can&rsquo;t gain market share without being a great marketer.
-      </blockquote>
-      <cite>Craig Sewing — Founder, American Dream Media</cite>
+<aside class="e-credibility adtv-reveal" aria-label="Credibility">
+  <div class="container">
+    <div class="e-credibility__inner">
+
+      <div class="e-credibility__awards">
+        <span class="e-credibility__award">Emmy-Featured</span>
+        <span class="e-credibility__award">Telly Award</span>
+        <span class="e-credibility__award">14+ Years On Air</span>
+      </div>
+
+      <div class="e-credibility__rule" aria-hidden="true"></div>
+
+      <div class="e-credibility__networks">
+        <a href="#" class="e-credibility__network" data-stub>YouTube</a>
+        <a href="#" class="e-credibility__network" data-stub>Roku</a>
+        <a href="#" class="e-credibility__network" data-stub>Fire&nbsp;TV</a>
+        <a href="#" class="e-credibility__network" data-stub>Samsung</a>
+        <a href="#" class="e-credibility__network" data-stub>Tubi</a>
+        <a href="#" class="e-credibility__network" data-stub>Bloomberg</a>
+      </div>
+
     </div>
   </div>
-</section>
+</aside>
 
 <!-- ============================================================
-     3. PLATFORM GRID
+     3. AUDIENCE SPLITTER — two paths from a single home
      ============================================================ -->
-<section class="section" aria-label="Where ADTV airs">
+<section class="section" aria-label="Choose your path">
   <div class="container">
     <div class="section__head adtv-reveal">
-      <span class="t-eyebrow">Distribution</span>
-      <h2>Your segments air<br>on these networks.</h2>
-      <p class="t-lead">A national footprint across streaming, broadcast, and OTT — so the show finds the audience, not the other way around.</p>
+      <span class="t-eyebrow">Two paths</span>
+      <h2>One network.<br>Two ways in.</h2>
+      <p class="t-lead">Build your brand on your own with Media AI &mdash; or have a conversation about the host network. Both paths run on the same playbook.</p>
     </div>
 
-    <div class="e-platform-grid" data-reveal-group>
-      <a class="e-platform-tile adtv-reveal" href="#" data-stub aria-label="YouTube"><span class="e-platform-tile__label">YouTube</span></a>
-      <a class="e-platform-tile adtv-reveal" href="#" data-stub aria-label="Roku"><span class="e-platform-tile__label">Roku</span></a>
-      <a class="e-platform-tile adtv-reveal" href="#" data-stub aria-label="Fire TV"><span class="e-platform-tile__label">Fire&nbsp;TV</span></a>
-      <a class="e-platform-tile adtv-reveal" href="#" data-stub aria-label="Samsung TV"><span class="e-platform-tile__label">Samsung</span></a>
-      <a class="e-platform-tile e-platform-tile--pending adtv-reveal" href="#" data-stub aria-label="Tubi (pending verification)"><span class="e-platform-tile__label">Tubi</span></a>
-      <a class="e-platform-tile e-platform-tile--pending adtv-reveal" href="#" data-stub aria-label="Bloomberg (pending verification)"><span class="e-platform-tile__label">Bloomberg</span></a>
+    <div class="e-splitter" data-reveal-group>
+
+      <article class="e-splitter__card adtv-reveal">
+        <span class="e-splitter__num" aria-hidden="true">A</span>
+        <div class="e-splitter__head">
+          <span class="t-eyebrow">For solo agents</span>
+          <h3>Media AI<br>Membership</h3>
+          <p class="e-splitter__lead">Marketing training, weekly coaching, and the community of 1,200+ hosts. Cancel any time. $99/month.</p>
+        </div>
+        <div class="e-splitter__cta">
+          <a href="media-ai.html" class="btn btn--primary">Join MediaAI</a>
+        </div>
+      </article>
+
+      <article class="e-splitter__card e-splitter__card--ink adtv-reveal">
+        <span class="e-splitter__num" aria-hidden="true">B</span>
+        <div class="e-splitter__head">
+          <span class="t-eyebrow">For top performers</span>
+          <h3>American Dream<br>Network</h3>
+          <p class="e-splitter__lead">National TV exposure for top-performing real estate professionals. Selective, by conversation. Book a discovery call.</p>
+        </div>
+        <div class="e-splitter__cta">
+          <a href="#" class="btn btn--ghost-light" data-stub>Learn More About ADM</a>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     4. AUTHORITY PROMO BLOCK
+     4. STATS BAR — 4 KPIs
+     ============================================================ -->
+<section aria-label="By the numbers">
+  <div class="container">
+    <div class="e-stats" data-reveal-group>
+      <div class="e-stat adtv-reveal">
+        <span class="e-stat__value">1,200<span class="e-stat__value-suffix">+</span></span>
+        <span class="e-stat__label">Hosts</span>
+      </div>
+      <div class="e-stat adtv-reveal">
+        <span class="e-stat__value">200<span class="e-stat__value-suffix">+</span></span>
+        <span class="e-stat__label">Markets</span>
+      </div>
+      <div class="e-stat adtv-reveal">
+        <span class="e-stat__value">300<span class="e-stat__value-suffix">+</span></span>
+        <span class="e-stat__label">Streaming Platforms</span>
+      </div>
+      <div class="e-stat adtv-reveal">
+        <span class="e-stat__value">14<span class="e-stat__value-suffix">yr</span></span>
+        <span class="e-stat__label">On Air</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. EDITORIAL MARQUEE — brand tagline strip
+     (replaces the curved-SVG marquee from the original)
+     ============================================================ -->
+<div class="e-marquee adtv-reveal" aria-hidden="true">
+  <div class="e-marquee__track">
+    <span class="e-marquee__item">
+      <span>Media</span>
+      <span class="e-marquee__dot"></span>
+      <span>Marketing</span>
+      <span class="e-marquee__dot"></span>
+      <span class="e-marquee__accent">AI</span>
+      <span class="e-marquee__dot"></span>
+      <span>Real Estate</span>
+      <span class="e-marquee__dot"></span>
+      <span class="e-marquee__accent">National TV</span>
+      <span class="e-marquee__dot"></span>
+    </span>
+    <!-- duplicate for seamless loop -->
+    <span class="e-marquee__item">
+      <span>Media</span>
+      <span class="e-marquee__dot"></span>
+      <span>Marketing</span>
+      <span class="e-marquee__dot"></span>
+      <span class="e-marquee__accent">AI</span>
+      <span class="e-marquee__dot"></span>
+      <span>Real Estate</span>
+      <span class="e-marquee__dot"></span>
+      <span class="e-marquee__accent">National TV</span>
+      <span class="e-marquee__dot"></span>
+    </span>
+  </div>
+</div>
+
+<!-- ============================================================
+     6. EPISODE GRID — 6 stories from the field (3×2)
+     ============================================================ -->
+<section class="section" aria-label="Inside the network">
+  <div class="container">
+    <div class="section__head adtv-reveal">
+      <span class="t-eyebrow">Inside the Network</span>
+      <h2>Stories from the field.</h2>
+      <p class="t-lead">Three minutes inside a market. Real agents. Real neighborhoods. Prestige production end-to-end.</p>
+    </div>
+
+    <div class="grid grid--3" data-reveal-group>
+
+      <article class="e-floating-card e-floating-card--clip adtv-reveal">
+        <a href="#" class="e-floating-card__media" data-stub aria-label="Watch Phoenix Skyline">
+          <img src="assets/img/show-still.jpg" alt="" loading="lazy">
+          <span class="e-floating-card__play"><span aria-hidden="true">▶</span></span>
+        </a>
+        <div class="e-floating-card__caption">
+          <h3>Phoenix Skyline</h3>
+          <span class="e-floating-card__meta">Season 7 · 4 min</span>
+        </div>
+      </article>
+
+      <article class="e-floating-card e-floating-card--clip adtv-reveal">
+        <a href="#" class="e-floating-card__media" data-stub aria-label="Watch Naples Coastline">
+          <img src="assets/img/host-tara.jpg" alt="" loading="lazy">
+          <span class="e-floating-card__play"><span aria-hidden="true">▶</span></span>
+        </a>
+        <div class="e-floating-card__caption">
+          <h3>Naples Coastline</h3>
+          <span class="e-floating-card__meta">Season 7 · 5 min</span>
+        </div>
+      </article>
+
+      <article class="e-floating-card e-floating-card--clip adtv-reveal">
+        <a href="#" class="e-floating-card__media" data-stub aria-label="Watch Atlanta Stories">
+          <img src="assets/img/host-john.jpg" alt="" loading="lazy">
+          <span class="e-floating-card__play"><span aria-hidden="true">▶</span></span>
+        </a>
+        <div class="e-floating-card__caption">
+          <h3>Atlanta Stories</h3>
+          <span class="e-floating-card__meta">Season 6 · 4 min</span>
+        </div>
+      </article>
+
+      <article class="e-floating-card e-floating-card--clip adtv-reveal">
+        <a href="#" class="e-floating-card__media" data-stub aria-label="Watch Austin Series">
+          <img src="assets/img/host-karen.jpeg" alt="" loading="lazy">
+          <span class="e-floating-card__play"><span aria-hidden="true">▶</span></span>
+        </a>
+        <div class="e-floating-card__caption">
+          <h3>Austin Series</h3>
+          <span class="e-floating-card__meta">Season 6 · 5 min</span>
+        </div>
+      </article>
+
+      <article class="e-floating-card e-floating-card--clip adtv-reveal">
+        <a href="#" class="e-floating-card__media" data-stub aria-label="Watch Grand Rapids">
+          <img src="assets/img/host-rhonda.png" alt="" loading="lazy">
+          <span class="e-floating-card__play"><span aria-hidden="true">▶</span></span>
+        </a>
+        <div class="e-floating-card__caption">
+          <h3>Grand Rapids</h3>
+          <span class="e-floating-card__meta">Season 5 · 4 min</span>
+        </div>
+      </article>
+
+      <article class="e-floating-card e-floating-card--clip adtv-reveal">
+        <a href="#" class="e-floating-card__media" data-stub aria-label="Watch San Diego Coast">
+          <img src="assets/img/host-clint.jpg" alt="" loading="lazy">
+          <span class="e-floating-card__play"><span aria-hidden="true">▶</span></span>
+        </a>
+        <div class="e-floating-card__caption">
+          <h3>San Diego Coast</h3>
+          <span class="e-floating-card__meta">Season 5 · 4 min</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. AUTHORITY PROMO BLOCK
      CTA hierarchy SWAPPED per change-plan §3:
      solid = Watch the Show, ghost = Explore the Host Program
      ============================================================ -->
@@ -153,7 +333,7 @@
           <span class="t-eyebrow e-promo__eyebrow">For Real Estate Professionals</span>
           <h2 class="e-promo__headline">Become the authority<br>in your market.</h2>
           <p class="e-promo__lead" data-copy="lori">
-            [LORI — softer consultative pitch. Watch is the magnet that softens the host pitch
+            [LORI &mdash; softer consultative pitch. Watch is the magnet that softens the host pitch
             (per change-plan §3). Lead with the show, not the application.]
           </p>
           <div class="e-promo__ctas">
@@ -170,57 +350,143 @@
 </section>
 
 <!-- ============================================================
-     5. SHOW CLIPS — 3-UP FLOATING CARDS
+     8. WATCH ON — full platform tile grid
      ============================================================ -->
-<section class="section section--elevated" aria-label="Inside the network">
+<section class="section section--elevated" aria-label="Where to watch">
   <div class="container">
     <div class="section__head adtv-reveal">
-      <span class="t-eyebrow">Inside the Network</span>
-      <h2>Stories from the field.</h2>
-      <p class="t-lead">Three minutes inside a market. Real agents. Real neighborhoods. Prestige production end-to-end.</p>
+      <span class="t-eyebrow">Watch On</span>
+      <h2>The shows on every screen<br>that matters.</h2>
     </div>
 
-    <div class="grid grid--3" data-reveal-group>
+    <div class="e-platform-grid" data-reveal-group>
+      <a class="e-platform-tile adtv-reveal" href="#" data-stub aria-label="Watch on YouTube"><span class="e-platform-tile__label">YouTube</span></a>
+      <a class="e-platform-tile adtv-reveal" href="#" data-stub aria-label="Watch on Roku"><span class="e-platform-tile__label">Roku</span></a>
+      <a class="e-platform-tile adtv-reveal" href="#" data-stub aria-label="Watch on Fire TV"><span class="e-platform-tile__label">Fire&nbsp;TV</span></a>
+      <a class="e-platform-tile adtv-reveal" href="#" data-stub aria-label="Watch on Samsung TV"><span class="e-platform-tile__label">Samsung</span></a>
+      <a class="e-platform-tile e-platform-tile--pending adtv-reveal" href="#" data-stub aria-label="Tubi (pending)"><span class="e-platform-tile__label">Tubi</span></a>
+      <a class="e-platform-tile e-platform-tile--pending adtv-reveal" href="#" data-stub aria-label="Bloomberg (pending)"><span class="e-platform-tile__label">Bloomberg</span></a>
+    </div>
+  </div>
+</section>
 
-      <article class="e-floating-card e-floating-card--clip adtv-reveal">
-        <a href="#" class="e-floating-card__media" data-stub aria-label="Watch episode — Phoenix, AZ">
-          <img src="assets/img/show-still.jpg" alt="Phoenix episode still" loading="lazy">
-          <span class="e-floating-card__play"><span aria-hidden="true">▶</span></span>
-        </a>
-        <div class="e-floating-card__caption">
-          <h3>Phoenix Skyline</h3>
-          <span class="e-floating-card__meta">Season 7 · 4 min</span>
-        </div>
-      </article>
+<!-- ============================================================
+     9. FEATURED HOSTS — 4×2 portrait grid (8 hosts)
+     ============================================================ -->
+<section class="section" aria-label="Featured hosts">
+  <div class="container">
+    <div class="section__head section__head--left adtv-reveal" style="text-align:left;">
+      <span class="t-eyebrow">The Network</span>
+      <h2>Hosts on the field.</h2>
+      <p class="t-lead">A national bench of top-performing real-estate professionals &mdash; each running a market, each on air.</p>
+    </div>
 
-      <article class="e-floating-card e-floating-card--clip adtv-reveal">
-        <a href="#" class="e-floating-card__media" data-stub aria-label="Watch episode — Naples, FL">
-          <img src="assets/img/host-tara.jpg" alt="Naples episode still" loading="lazy">
-          <span class="e-floating-card__play"><span aria-hidden="true">▶</span></span>
-        </a>
-        <div class="e-floating-card__caption">
-          <h3>Naples Coastline</h3>
-          <span class="e-floating-card__meta">Season 7 · 5 min</span>
-        </div>
-      </article>
+    <div class="e-host-grid" data-reveal-group>
 
-      <article class="e-floating-card e-floating-card--clip adtv-reveal">
-        <a href="#" class="e-floating-card__media" data-stub aria-label="Watch episode — Atlanta, GA">
-          <img src="assets/img/host-john.jpg" alt="Atlanta episode still" loading="lazy">
-          <span class="e-floating-card__play"><span aria-hidden="true">▶</span></span>
-        </a>
-        <div class="e-floating-card__caption">
-          <h3>Atlanta Stories</h3>
-          <span class="e-floating-card__meta">Season 6 · 4 min</span>
+      <a href="#" class="e-host adtv-reveal" data-stub>
+        <img src="assets/img/host-tara.jpg" alt="Tara Polley">
+        <div class="e-host__caption">
+          <span class="e-host__name">Tara Polley</span>
+          <span class="e-host__market">Phoenix · Arizona</span>
         </div>
-      </article>
+      </a>
+
+      <a href="#" class="e-host adtv-reveal" data-stub>
+        <img src="assets/img/host-clint.jpg" alt="Clint Jordan">
+        <div class="e-host__caption">
+          <span class="e-host__name">Clint Jordan</span>
+          <span class="e-host__market">Naples · Florida</span>
+        </div>
+      </a>
+
+      <a href="#" class="e-host adtv-reveal" data-stub>
+        <img src="assets/img/host-diante.jpeg" alt="Diante Lawrence">
+        <div class="e-host__caption">
+          <span class="e-host__name">Diante Lawrence</span>
+          <span class="e-host__market">Atlanta · Georgia</span>
+        </div>
+      </a>
+
+      <a href="#" class="e-host adtv-reveal" data-stub>
+        <img src="assets/img/host-john.jpg" alt="John Brink">
+        <div class="e-host__caption">
+          <span class="e-host__name">John Brink</span>
+          <span class="e-host__market">Grand Rapids · Michigan</span>
+        </div>
+      </a>
+
+      <a href="#" class="e-host adtv-reveal" data-stub>
+        <img src="assets/img/host-karen.jpeg" alt="Karen Stone">
+        <div class="e-host__caption">
+          <span class="e-host__name">Karen Stone</span>
+          <span class="e-host__market">Austin · Texas</span>
+        </div>
+      </a>
+
+      <a href="#" class="e-host adtv-reveal" data-stub>
+        <img src="assets/img/host-kim-aaron.jpg" alt="Kim &amp; Aaron Braunstein">
+        <div class="e-host__caption">
+          <span class="e-host__name">Kim &amp; Aaron Braunstein</span>
+          <span class="e-host__market">San Diego · California</span>
+        </div>
+      </a>
+
+      <a href="#" class="e-host adtv-reveal" data-stub>
+        <img src="assets/img/host-lloyd.jpg" alt="Lloyd Fox">
+        <div class="e-host__caption">
+          <span class="e-host__name">Lloyd Fox</span>
+          <span class="e-host__market">Charleston · South Carolina</span>
+        </div>
+      </a>
+
+      <a href="#" class="e-host adtv-reveal" data-stub>
+        <img src="assets/img/host-rhonda.png" alt="Rhonda Gailey">
+        <div class="e-host__caption">
+          <span class="e-host__name">Rhonda Gailey</span>
+          <span class="e-host__market">Nashville · Tennessee</span>
+        </div>
+      </a>
 
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     6. TESTIMONIAL PULLS — 3 static
+     10. FOUNDER SECTION — Craig portrait + bio + signature quote
+     ============================================================ -->
+<section class="section section--soft" aria-label="Founder">
+  <div class="container">
+    <div class="e-founder" data-reveal-group>
+
+      <div class="e-founder__visual adtv-reveal">
+        <img src="assets/img/craig-sewing.png" alt="Craig Sewing &mdash; founder, American Dream Media">
+        <span class="e-founder__visual-tag">Founder · On Air</span>
+      </div>
+
+      <div class="e-founder__copy adtv-reveal">
+        <span class="t-eyebrow e-founder__eyebrow">A note from Craig</span>
+        <h2>Built by a real-estate guy<br>who got into media.</h2>
+        <p class="t-lead" data-copy="lori">
+          [LORI &mdash; Craig backstory, two short paragraphs. Pattern: he started in real estate,
+          saw the marketing gap, built American Dream Media around the idea that local agents
+          deserve national-grade production.]
+        </p>
+        <p data-copy="lori">
+          [LORI &mdash; second paragraph. Pivot to the present: 14 years on air, 1,200+ hosts,
+          and the Media AI program that opens that same playbook to anyone.]
+        </p>
+        <div class="e-founder__signature">
+          &ldquo;You can&rsquo;t gain market share without being a great marketer.&rdquo;
+          <br><span class="t-eyebrow" style="margin-top:var(--space-sm);display:inline-block;">Craig Sewing &mdash; Founder, American Dream Media</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     11. TESTIMONIAL PULLS — 3 host voices
      ============================================================ -->
 <section class="section" aria-label="What hosts say">
   <div class="container">
@@ -234,8 +500,8 @@
       <article class="e-testimonial adtv-reveal">
         <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
         <p class="e-testimonial__quote" data-copy="lori">
-          [LORI — pull from host #1. Pattern: brand-led, not "I got more leads."
-          The testimonial speaks to authority and prestige.]
+          [LORI &mdash; pull from host #1. Pattern: brand-led, not "I got more leads."
+          Speaks to authority and prestige.]
         </p>
         <div class="e-testimonial__cite">
           <div class="e-testimonial__avatar"><img src="assets/img/host-tara.jpg" alt=""></div>
@@ -249,7 +515,7 @@
       <article class="e-testimonial adtv-reveal">
         <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
         <p class="e-testimonial__quote" data-copy="lori">
-          [LORI — pull from host #2. Different angle: the production / on-set craft.]
+          [LORI &mdash; pull from host #2. Different angle: the production / on-set craft.]
         </p>
         <div class="e-testimonial__cite">
           <div class="e-testimonial__avatar"><img src="assets/img/host-john.jpg" alt=""></div>
@@ -263,7 +529,7 @@
       <article class="e-testimonial adtv-reveal">
         <span class="e-testimonial__mark" aria-hidden="true">&ldquo;</span>
         <p class="e-testimonial__quote" data-copy="lori">
-          [LORI — pull from host #3. Different angle: community / the network of hosts.]
+          [LORI &mdash; pull from host #3. Different angle: community / the network of hosts.]
         </p>
         <div class="e-testimonial__cite">
           <div class="e-testimonial__avatar"><img src="assets/img/host-karen.jpeg" alt=""></div>
@@ -279,7 +545,7 @@
 </section>
 
 <!-- ============================================================
-     7. FAQ
+     12. FAQ
      ============================================================ -->
 <section class="section section--band" aria-label="Frequently asked">
   <div class="container">
@@ -292,48 +558,60 @@
 
       <div class="e-faq__item adtv-reveal">
         <button class="e-faq__trigger" type="button">
-          <span data-copy="lori">[LORI Q1 — about the shows, plural]</span>
+          <span data-copy="lori">[LORI Q1 &mdash; about the shows, plural]</span>
           <span class="e-faq__icon" aria-hidden="true"></span>
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
           <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A1 — consultative wording per change-plan §3 FAQ requirements. Use "shows" plural, not "the show." Remove any application/casting language.]</p>
+            <p>[LORI A1 &mdash; consultative wording per change-plan §3 FAQ requirements. Use "shows" plural, not "the show." Remove any application/casting language.]</p>
           </div>
         </div></div>
       </div>
 
       <div class="e-faq__item adtv-reveal">
         <button class="e-faq__trigger" type="button">
-          <span data-copy="lori">[LORI Q2 — what is Media AI?]</span>
+          <span data-copy="lori">[LORI Q2 &mdash; what is Media AI?]</span>
           <span class="e-faq__icon" aria-hidden="true"></span>
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
           <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A2 — Media AI = $99/mo membership. Same training/coaching/community used by 1,200+ hosts. No mention of "Academy" as the program name.]</p>
+            <p>[LORI A2 &mdash; Media AI = $99/mo membership. Same training/coaching/community used by 1,200+ hosts.]</p>
           </div>
         </div></div>
       </div>
 
       <div class="e-faq__item adtv-reveal">
         <button class="e-faq__trigger" type="button">
-          <span data-copy="lori">[LORI Q3 — how do hosts join the network?]</span>
+          <span data-copy="lori">[LORI Q3 &mdash; how do hosts join the network?]</span>
           <span class="e-faq__icon" aria-hidden="true"></span>
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
           <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A3 — frame as "learn how our hosts joined the network" per change-plan §5. Direct interested visitors to "Learn More About American Dream Media" → discovery call.]</p>
+            <p>[LORI A3 &mdash; frame as "learn how our hosts joined the network" per change-plan §5. Direct interested visitors to "Learn More About American Dream Media" → discovery call.]</p>
           </div>
         </div></div>
       </div>
 
       <div class="e-faq__item adtv-reveal">
         <button class="e-faq__trigger" type="button">
-          <span data-copy="lori">[LORI Q4 — where do the shows air?]</span>
+          <span data-copy="lori">[LORI Q4 &mdash; where do the shows air?]</span>
           <span class="e-faq__icon" aria-hidden="true"></span>
         </button>
         <div class="e-faq__panel"><div class="e-faq__panel-inner">
           <div class="e-faq__answer" data-copy="lori">
-            <p>[LORI A4 — list confirmed networks (YouTube, Roku, Fire TV, Samsung). Note Tubi/Bloomberg pending verification.]</p>
+            <p>[LORI A4 &mdash; list confirmed networks (YouTube, Roku, Fire TV, Samsung). Note Tubi/Bloomberg pending verification.]</p>
+          </div>
+        </div></div>
+      </div>
+
+      <div class="e-faq__item adtv-reveal">
+        <button class="e-faq__trigger" type="button">
+          <span data-copy="lori">[LORI Q5 &mdash; what's the cost?]</span>
+          <span class="e-faq__icon" aria-hidden="true"></span>
+        </button>
+        <div class="e-faq__panel"><div class="e-faq__panel-inner">
+          <div class="e-faq__answer" data-copy="lori">
+            <p>[LORI A5 &mdash; Media AI is $99/mo. The host route is by conversation. No casting / application costs surfaced here.]</p>
           </div>
         </div></div>
       </div>
@@ -343,7 +621,7 @@
 </section>
 
 <!-- ============================================================
-     8. BOTTOM CTA BAND
+     13. BOTTOM CTA BAND
      ============================================================ -->
 <section aria-label="Get started">
   <div class="e-promo e-promo--ink e-promo--cta-band adtv-reveal">
@@ -352,7 +630,7 @@
         <span class="t-eyebrow e-promo__eyebrow">Two ways in</span>
         <h2 class="e-promo__headline" style="color:#fff;">Start where you are.</h2>
         <p class="e-promo__lead" style="color:rgba(255,255,255,0.78);">
-          Build your brand with Media AI for $99/month. Or learn how the host network grew its national footprint — by invitation, by conversation.
+          Build your brand with Media AI for $99/month. Or learn how the host network grew its national footprint &mdash; by invitation, by conversation.
         </p>
         <div class="e-promo__ctas">
           <a href="media-ai.html" class="btn btn--primary btn--lg">Join MediaAI</a>

@@ -118,3 +118,102 @@
 .e-hero--media-ai { background: var(--color-bg-elevated); }
 .e-hero--media-ai .e-hero__visual { aspect-ratio: auto; background: transparent; box-shadow: none; }
 .e-hero--media-ai .e-hero__visual::after { display: none; }
+
+/* Immersive variant — full-bleed image with dark overlay (Home hero option) */
+.e-hero--immersive {
+  min-height: clamp(560px, 80vh, 820px);
+  padding-block: 0;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background: var(--color-ink);
+  position: relative;
+  overflow: hidden;
+}
+
+.e-hero--immersive .e-hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.e-hero--immersive .e-hero__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: contrast(1.05) saturate(0.92);
+}
+
+.e-hero--immersive .e-hero__bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(10, 27, 46, 0.55) 0%, rgba(10, 27, 46, 0.86) 100%),
+    radial-gradient(circle at 25% 30%, rgba(5, 126, 192, 0.30), transparent 55%);
+}
+
+.e-hero--immersive .e-hero__inner {
+  grid-template-columns: 1fr;
+  position: relative;
+  z-index: 1;
+  padding-block: var(--space-3xl);
+}
+
+@media (min-width: 880px) {
+  .e-hero--immersive .e-hero__inner {
+    grid-template-columns: 1.4fr 0.6fr;
+    align-items: end;
+  }
+}
+
+.e-hero--immersive .e-hero__copy { max-width: 44rem; }
+.e-hero--immersive .e-hero__eyebrow { color: var(--color-brand-light); }
+.e-hero--immersive .t-display { color: #fff; }
+.e-hero--immersive .t-display--accent { color: var(--color-brand-light); }
+.e-hero--immersive .e-hero__lead { color: rgba(255, 255, 255, 0.85); }
+.e-hero--immersive .e-hero__meta { color: rgba(255, 255, 255, 0.75); }
+.e-hero--immersive .e-hero__meta-divider { background: rgba(255, 255, 255, 0.24); }
+.e-hero--immersive .e-hero__meta strong { color: #fff !important; }
+
+.e-hero--immersive .e-hero__sidecard {
+  position: relative;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-card);
+  padding: var(--space-xl);
+}
+
+.e-hero--immersive .e-hero__sidecard h4 {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 700;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-brand-light);
+  margin-bottom: var(--space-md);
+}
+
+.e-hero--immersive .e-hero__sidecard ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.e-hero--immersive .e-hero__sidecard li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.e-hero--immersive .e-hero__sidecard li::before {
+  content: "";
+  width: 14px; height: 1px;
+  background: var(--color-brand-light);
+  display: inline-block;
+}

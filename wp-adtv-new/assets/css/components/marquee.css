@@ -1,0 +1,70 @@
+/* EditorialMarquee — single-line horizontal scroll, brand-soft band
+   Replaces the original curved-SVG marquee with a quieter editorial pattern. */
+
+.e-marquee {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-ink);
+  color: #fff;
+  padding-block: var(--space-xl);
+  border-block: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.e-marquee--soft {
+  background: var(--color-brand-soft);
+  color: var(--color-ink);
+  border-block: 1px solid var(--color-divider);
+}
+
+.e-marquee__track {
+  display: flex;
+  gap: var(--space-2xl);
+  animation: e-marquee-scroll 40s linear infinite;
+  width: max-content;
+  align-items: center;
+}
+
+.e-marquee:hover .e-marquee__track {
+  animation-play-state: paused;
+}
+
+.e-marquee__item {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.4rem + 2.5vw, 4rem);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.e-marquee__dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--color-brand-light);
+  display: inline-block;
+}
+
+.e-marquee--soft .e-marquee__dot {
+  background: var(--color-brand);
+}
+
+.e-marquee__accent {
+  color: var(--color-brand-light);
+  font-style: italic;
+  font-family: var(--font-serif);
+  font-size: 0.9em;
+}
+
+.e-marquee--soft .e-marquee__accent { color: var(--color-brand); }
+
+@keyframes e-marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .e-marquee__track { animation: none; }
+}
