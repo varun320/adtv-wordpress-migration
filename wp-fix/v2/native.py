@@ -90,7 +90,8 @@ def heading(
             "isLinked": False,
         }
     if css_classes:
-        s["_css_classes"] = css_classes
+        s["css_classes"] = css_classes
+        s["_element_classes"] = css_classes
     return {
         "id": nid(),
         "elType": "widget",
@@ -124,7 +125,8 @@ def text_editor(
         if line_height is not None:
             s["typography_line_height"] = {"unit": "em", "size": line_height}
     if css_classes:
-        s["_css_classes"] = css_classes
+        s["css_classes"] = css_classes
+        s["_element_classes"] = css_classes
     return {
         "id": nid(),
         "elType": "widget",
@@ -200,7 +202,8 @@ def button(
             "isLinked": True,
         }
     if css_classes:
-        s["_css_classes"] = css_classes
+        s["css_classes"] = css_classes
+        s["_element_classes"] = css_classes
     return {
         "id": nid(),
         "elType": "widget",
@@ -227,7 +230,8 @@ def image_widget(
         s["link_to"] = "custom"
         s["link"] = {"url": link_url, "is_external": "", "nofollow": ""}
     if css_classes:
-        s["_css_classes"] = css_classes
+        s["css_classes"] = css_classes
+        s["_element_classes"] = css_classes
     return {
         "id": nid(),
         "elType": "widget",
@@ -272,7 +276,8 @@ def accordion_widget(
         "content_typography_line_height": {"unit": "em", "size": 1.625},
     }
     if css_classes:
-        s["_css_classes"] = css_classes
+        s["css_classes"] = css_classes
+        s["_element_classes"] = css_classes
     return {
         "id": nid(),
         "elType": "widget",
@@ -286,7 +291,8 @@ def html_widget(html: str, *, css_classes: str | None = None) -> dict[str, Any]:
     """Bespoke HTML escape hatch — used for marquees, carousels, decorative shells."""
     s: dict[str, Any] = {"html": html}
     if css_classes:
-        s["_css_classes"] = css_classes
+        s["css_classes"] = css_classes
+        s["_element_classes"] = css_classes
     return {
         "id": nid(),
         "elType": "widget",
@@ -327,7 +333,8 @@ def column(
     if custom_css:
         s["custom_css"] = custom_css
     if css_classes:
-        s["_css_classes"] = css_classes
+        s["css_classes"] = css_classes
+        s["_element_classes"] = css_classes
     if align_items:
         s["align_items"] = align_items
     return {
@@ -425,7 +432,8 @@ def section(
     if custom_css:
         s["custom_css"] = custom_css
     if css_classes:
-        s["_css_classes"] = css_classes
+        s["css_classes"] = css_classes
+        s["_element_classes"] = css_classes
     return {
         "id": nid(),
         "elType": "section",
